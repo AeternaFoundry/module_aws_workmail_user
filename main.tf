@@ -5,22 +5,22 @@ resource "aws_workmail_user" "workmail_users" {
   email                           = each.value.email
   name                            = each.value.name
   organization_id                 = each.value.organization_id
-  telephone                       = each.value.telephone
-  street                          = each.value.street
-  region                          = each.value.region
-  password                        = each.value.password
-  office                          = each.value.office
-  last_name                       = each.value.last_name
-  job_title                       = each.value.job_title
-  identity_provider_user_id       = each.value.identity_provider_user_id
-  user_role                       = each.value.user_role
-  hidden_from_global_address_list = each.value.hidden_from_global_address_list
-  first_name                      = each.value.first_name
-  department                      = each.value.department
-  country                         = each.value.country
-  company                         = each.value.company
   city                            = each.value.city
+  company                         = each.value.company
+  country                         = each.value.country
+  department                      = each.value.department
+  first_name                      = each.value.first_name
+  hidden_from_global_address_list = each.value.hidden_from_global_address_list
+  identity_provider_user_id       = each.value.identity_provider_user_id
   initials                        = each.value.initials
+  job_title                       = each.value.job_title
+  last_name                       = each.value.last_name
+  office                          = each.value.office
+  password                        = each.value.password
+  region                          = each.value.region
+  street                          = each.value.street
+  telephone                       = each.value.telephone
+  user_role                       = each.value.user_role
   zip_code                        = each.value.zip_code
 }
 
